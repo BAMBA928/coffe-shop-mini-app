@@ -1,0 +1,25 @@
+{
+  "pages": ["pages/home/index", "pages/catalog/index", "pages/favorites/index", "pages/cart/index", "pages/orders/index"],
+  "window": {
+    "navigationBarTitleText": "Coffee Shop",
+    "navigationBarBackgroundColor": "#0B0603",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#F8F3EE",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#8A7A70",
+    "selectedColor": "#B6642E",
+    "backgroundColor": "#FFFDFC",
+    "borderStyle": "white",
+    "list": [
+      {"pagePath": "pages/home/index", "text": "Accueil"},
+      {"pagePath": "pages/catalog/index", "text": "Catalogue"},
+      {"pagePath": "pages/favorites/index", "text": "Favoris"},
+      {"pagePath": "pages/cart/index", "text": "Panier"},
+      {"pagePath": "pages/orders/index", "text": "Commandes"}
+    ]
+  },
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents"
+}
