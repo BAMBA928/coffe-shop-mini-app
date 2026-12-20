@@ -1,0 +1,47 @@
+{
+  "projectid": "touristId_Coffee%20Shop",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "newFeature": true,
+    "autoAudits": false,
+    "nodeModules": true,
+    "uploadWithSourceMap": true,
+    "uglifyFileName": true,
+    "remoteDebugLogEnable": true,
+    "prefetch": false
+  },
+  "SASLibVersion": "2.4.8",
+  "compileType": "miniprogram",
+  "createTime": 1797736943518,
+  "accessTime": 1797736943518,
+  "packOptions": {
+    "ignore": []
+  },
+  "debugOptions": {
+    "hidedInDevtools": []
+  },
+  "SASappid": "touristId",
+  "projectname": "Coffee%20Shop",
+  "scripts": {},
+  "condition": {
+    "search": {
+      "current": -1,
+      "list": []
+    },
+    "conversation": {
+      "current": -1,
+      "list": []
+    },
+    "game": {
+      "current": -1,
+      "list": []
+    },
+    "miniprogram": {
+      "current": -1,
+      "list": []
+    }
+  }
+}
