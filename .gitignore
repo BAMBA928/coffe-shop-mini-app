@@ -1,0 +1,8 @@
+# Local TCMPP / environment configuration
+utils/config.js
+
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+.DS_Store
